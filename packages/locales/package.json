@@ -22,8 +22,8 @@
     "localenames-data"
   ],
   "scripts": {
-    "dev": "node init && tsup --watch",
-    "build": "node init && pnpm typecheck && tsup",
+    "dev": "tsup --watch",
+    "build": "pnpm typecheck && tsup",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "test:watch": "vitest"

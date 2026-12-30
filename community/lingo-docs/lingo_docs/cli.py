@@ -16,8 +16,6 @@ from rich.table import Table
 
 from lingodotdev import LingoDotDevEngine
 
-import utils.transport
-import utils.session
 load_dotenv()
 
 app = typer.Typer(

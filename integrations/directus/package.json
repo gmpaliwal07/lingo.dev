@@ -22,8 +22,8 @@
     "changelog.md"
   ],
   "scripts": {
-    "dev": "node init && tsup --watch",
-    "build": "node init && tsc --noEmit && tsup",
+    "dev": "tsup --watch",
+    "build": "tsc --noEmit && tsup",
     "test": "vitest run"
   },
   "license": "Apache-2.0",
