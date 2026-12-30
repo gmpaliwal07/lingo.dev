@@ -11,8 +11,6 @@ from .models import whisper, generate_text
 from .utils.utils import extract_audio, translate_text_with_lingo       
 from fastapi.middleware.cors import CORSMiddleware
 
-import utils.transport
-import utils.session
 app = FastAPI(title="Video Lingo AI API")
 app.add_middleware(
     CORSMiddleware,
